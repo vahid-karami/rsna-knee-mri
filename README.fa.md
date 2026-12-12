@@ -1,6 +1,6 @@
 <p align="center">
-  <a href="README.md"><img src="https://img.shields.io/badge/Language-English-1f6feb?style=for-the-badge" alt="English"></a>
-  <a href="README.fa.md"><img src="https://img.shields.io/badge/%D8%B2%D8%A8%D8%A7%D9%86-%D9%81%D8%A7%D8%B1%D8%B3%DB%8C-2ea043?style=for-the-badge" alt="فارسی"></a>
+  <a href="README.md"><img src="docs/img/lang-en.svg" alt="English" height="36"></a>
+  <a href="README.fa.md"><img src="docs/img/lang-fa.svg" alt="فارسی" height="36"></a>
 </p>
 
 <div dir="rtl">
