@@ -39,13 +39,15 @@ flowchart LR
 
 ## Results
 
-> 🚧 Experiments are running. Results will be added here.
+The full run has not been done yet. My Colab sessions kept resetting before the long steps finished,
+so there are no numbers here for now. I did not want to put estimates in their place.
+The full write-up, with the reasons behind each design choice, is in **[docs/REPORT.md](docs/REPORT.md)**.
 
 | Stage | Macro ROC-AUC (expert-labelled studies) |
 |---|---|
-| Report labels: rules | in progress |
-| Report labels: LLM | in progress |
-| Image model (EfficientNet-B0, 1,500 studies) | in progress |
+| Report labels: rules | not run yet |
+| Report labels: LLM | not run yet |
+| Image model (EfficientNet-B0, 1,500 studies) | not run yet |
 
 <!-- After training: put results.png (downloaded by the Colab notebook) into docs/ and uncomment:
 ![results](docs/results.png)
